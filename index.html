@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guru Gur Education Point</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/png" href="https://i.ibb.co/bMG5D5g4/your-image-name.png">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+<nav>
+    <div class="logo">
+        <img src="https://i.ibb.co/bMG5D5g4/your-image-name.png" alt="Logo">
+        <h1>Guru Gur Education Point</h1>
+    </div>
+
+    <div class="menu-toggle" id="menu-toggle">
+        ☰
+    </div>
+
+    <ul id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="courses.html">Courses</a></li>
+        <li><a href="aboutus.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+    <section class="hero">
+        <div>
+            <h2>Welcome to Guru Gur Education Point</h2>
+            <p>Learn Computer Skills For Your Bright Future</p>
+            <a href="#courses" class="btn">Explore Courses</a>
+        </div>
+    </section>
+
+    <section class="section" id="courses">
+        <h2>Our Courses</h2>
+
+        <div class="courses">
+
+            <div class="card">
+                <h3>Basic Computer</h3>
+                <p>Learn fundamentals of computer and typing.</p>
+            </div>
+
+            <div class="card">
+                <h3>MS Office</h3>
+                <p>Word, Excel, PowerPoint full training.</p>
+            </div>
+
+            <div class="card">
+                <h3>Tally</h3>
+                <p>Accounting software training.</p>
+            </div>
+
+            <div class="card">
+                <h3>Diploma In Computer Application</h3>
+                <p>Learn Tally, Typing, Programming Language.</p>
+            </div>
+
+        </div>
+    </section>
+
+
+    <section class="section" id="contact">
+        <h2>Contact Us</h2>
+        <p>📍 Main Bazar Sehna, Barnala, Punjab </p>
+        <p>📞 Phone: <a class="contact" href="tel:+918968012925">+918968012925</a> , <a class="contact"
+                href="tel:+917087699125">+917087699125</a></p>
+        <p>📧 Email: <a class="contact" href="mailto:gurugur1225@gmail.com">gurugur1225@gmail.com</a></p>
+    </section>
+
+    <footer>
+
+        <p>© 2026 Computer Education Center | Powered by RSSAEDU</p>
+
+        <p class="foote">Providing Professional Computer Education Since October 2024</p>
+
+    </footer>
+
+</body>
+<script>
+
+const toggle = document.getElementById("menu-toggle");
+const navLinks = document.getElementById("nav-links");
+
+toggle.addEventListener("click", () => {
+navLinks.classList.toggle("show");
+});
+
+</script>
+</html>

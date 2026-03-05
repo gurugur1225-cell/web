@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Contact Us - Guru Gur Education Point</title>
+
+<link rel="icon" type="image/png" href="https://i.ibb.co/bMG5D5g4/your-image-name.png">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+/* RESET */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f5f7fb;
+color:#333;
+line-height:1.6;
+overflow-x:hidden;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 8%;
+background:#0a2540;
+color:white;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.logo img{
+width:40px;
+height:40px;
+border-radius:50%;
+}
+
+nav h1{
+font-size:22px;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:25px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-size:15px;
+transition:0.3s;
+}
+
+nav ul li a:hover{
+color:#00c6ff;
+}
+
+/* MOBILE MENU BUTTON */
+
+.menu-toggle{
+display:none;
+font-size:28px;
+cursor:pointer;
+}
+
+/* HERO */
+
+.hero{
+height:35vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+background:linear-gradient(135deg,#0077ff,#00c6ff);
+color:white;
+}
+
+.hero h2{
+font-size:40px;
+animation:fadeIn 1.5s ease;
+}
+
+/* SECTION */
+
+.section{
+padding:70px 10%;
+text-align:center;
+}
+
+.section h2{
+font-size:32px;
+margin-bottom:40px;
+color:#0a2540;
+}
+
+/* CONTACT LAYOUT */
+
+.contact-container{
+display:flex;
+justify-content:center;
+gap:40px;
+flex-wrap:wrap;
+}
+
+/* CONTACT INFO */
+
+.contact-info{
+background:white;
+padding:30px;
+width:320px;
+border-radius:12px;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+text-align:left;
+}
+
+.contact-info h3{
+margin-bottom:15px;
+color:#0a2540;
+}
+
+.contact-info p{
+margin-bottom:10px;
+}
+
+.contact-link{
+color:#0077ff;
+text-decoration:none;
+}
+
+.contact-link:hover{
+text-decoration:underline;
+}
+
+/* FORM */
+
+.contact-form{
+background:white;
+padding:30px;
+width:420px;
+border-radius:12px;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+.contact-form h3{
+margin-bottom:15px;
+color:#0a2540;
+}
+
+.contact-form form{
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+.contact-form input,
+.contact-form textarea{
+padding:12px;
+border:1px solid #ccc;
+border-radius:8px;
+font-size:14px;
+}
+
+.contact-form textarea{
+height:120px;
+resize:none;
+}
+
+.contact-form button{
+padding:12px;
+border:none;
+background:#0077ff;
+color:white;
+border-radius:25px;
+font-weight:600;
+cursor:pointer;
+transition:0.3s;
+}
+
+.contact-form button:hover{
+background:#0a2540;
+}
+
+/* FOOTER */
+
+footer{
+background:#0a2540;
+color:white;
+padding:20px;
+text-align:center;
+margin-top:60px;
+}
+
+.foote{
+font-size:14px;
+margin-top:5px;
+color:#ddd;
+}
+
+/* ANIMATION */
+
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(20px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width:768px){
+
+nav{
+padding:15px 5%;
+}
+
+.logo h1{
+font-size:18px;
+}
+
+.menu-toggle{
+display:block;
+}
+
+/* MOBILE NAV */
+
+nav ul{
+position:absolute;
+top:70px;
+left:0;
+width:100%;
+background:#0a2540;
+flex-direction:column;
+text-align:center;
+display:none;
+}
+
+nav ul.show{
+display:flex;
+}
+
+nav ul li{
+margin:15px 0;
+}
+
+/* HERO */
+
+.hero{
+height:30vh;
+}
+
+.hero h2{
+font-size:28px;
+}
+
+/* CONTACT */
+
+.contact-container{
+flex-direction:column;
+align-items:center;
+}
+
+.contact-info,
+.contact-form{
+width:100%;
+max-width:450px;
+}
+
+.section{
+padding:50px 20px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+<div class="logo">
+<img src="https://i.ibb.co/bMG5D5g4/your-image-name.png" alt="Logo">
+<h1>Guru Gur Education Point</h1>
+</div>
+
+<div class="menu-toggle" id="menu-toggle">☰</div>
+
+<ul id="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="courses.html">Courses</a></li>
+<li><a href="aboutus.html">About</a></li>
+<li><a href="contact.html">Contact</a></li>
+</ul>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+<h2>Contact Us</h2>
+</section>
+
+<!-- CONTACT SECTION -->
+
+<section class="section">
+
+<h2>Get In Touch</h2>
+
+<div class="contact-container">
+
+<div class="contact-info">
+
+<h3>Institute Address</h3>
+
+<p>📍 Main Bazar Sehna, Barnala, Punjab</p>
+
+<p><strong>📞 Phone</strong></p>
+
+<p>
+<a class="contact-link" href="tel:+918968012925">+91 8968012925</a><br>
+<a class="contact-link" href="tel:+917087699125">+91 7087699125</a>
+</p>
+
+<p><strong>📧 Email</strong></p>
+
+<p>
+<a class="contact-link" href="mailto:gurugur1225@gmail.com">
+gurugur1225@gmail.com
+</a>
+</p>
+
+</div>
+
+<div class="contact-form">
+
+<h3>Send Us a Message</h3>
+
+<form id="contactForm">
+
+<input type="text" name="name" placeholder="Your Name" required>
+
+<input type="email" name="email" placeholder="Your Email" required>
+
+<input type="text" name="phone" placeholder="Phone Number">
+
+<textarea name="message" placeholder="Your Message" required></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+<p id="formStatus"></p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<p>© 2026 Computer Education Center | Powered by RSSAEDU</p>
+
+<p class="foote">
+Providing Professional Computer Education Since October 2024
+</p>
+
+</footer>
+
+<script>
+
+const toggle = document.getElementById("menu-toggle");
+const navLinks = document.getElementById("nav-links");
+
+toggle.addEventListener("click", () => {
+navLinks.classList.toggle("show");
+});
+
+</script>
+
+</body>
+</html>

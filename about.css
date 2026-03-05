@@ -1,0 +1,264 @@
+/* RESET */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f5f7fb;
+color:#333;
+line-height:1.6;
+overflow-x:hidden;
+}
+
+/* NAVBAR */
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 8%;
+background:#0a2540;
+color:white;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+display:flex;
+align-items:center;
+gap:10px;
+}
+
+.logo img{
+width:40px;
+height:40px;
+border-radius:50%;
+object-fit:cover;
+}
+
+nav h1{
+font-size:22px;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:25px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-size:15px;
+transition:0.3s;
+}
+
+nav ul li a:hover{
+color:#00c6ff;
+}
+
+/* MOBILE MENU BUTTON */
+
+.menu-toggle{
+display:none;
+font-size:28px;
+cursor:pointer;
+}
+
+/* HERO SECTION */
+
+.hero{
+height:60vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+background:linear-gradient(135deg,#0077ff,#00c6ff);
+color:white;
+padding:20px;
+}
+
+.hero h2{
+font-size:40px;
+margin-bottom:10px;
+animation:fadeIn 2s ease;
+}
+
+.hero p{
+font-size:18px;
+max-width:600px;
+margin:auto;
+}
+
+/* SECTION */
+
+.section{
+padding:70px 10%;
+text-align:center;
+}
+
+.section h2{
+font-size:32px;
+margin-bottom:30px;
+color:#0a2540;
+}
+
+.section p{
+max-width:800px;
+margin:auto;
+font-size:17px;
+color:#555;
+}
+
+/* COURSES GRID */
+
+.courses{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+margin-top:40px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:12px;
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+box-shadow:0 15px 35px rgba(0,0,0,0.15);
+}
+
+.card h3{
+margin-bottom:10px;
+color:#0077ff;
+}
+
+.card p{
+font-size:15px;
+color:#666;
+}
+
+/* VISION & MISSION */
+
+.vision,
+.mission{
+background:white;
+padding:40px;
+border-radius:10px;
+box-shadow:0 8px 20px rgba(0,0,0,0.08);
+max-width:900px;
+margin:30px auto;
+}
+
+/* BUTTON */
+
+.btn{
+padding:12px 30px;
+background:white;
+color:#0077ff;
+border-radius:30px;
+text-decoration:none;
+font-weight:600;
+transition:0.3s;
+display:inline-block;
+margin-top:20px;
+}
+
+.btn:hover{
+background:#0a2540;
+color:white;
+}
+
+/* FOOTER */
+
+footer{
+background:#0a2540;
+color:white;
+padding:20px;
+text-align:center;
+margin-top:40px;
+}
+
+.foote{
+color:#ddd;
+font-size:14px;
+margin-top:5px;
+}
+
+/* ANIMATION */
+
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(20px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width:768px){
+
+nav{
+padding:15px 5%;
+}
+
+.logo h1{
+font-size:18px;
+}
+
+.menu-toggle{
+display:block;
+}
+
+nav ul{
+position:absolute;
+top:70px;
+left:0;
+width:100%;
+background:#0a2540;
+flex-direction:column;
+text-align:center;
+display:none;
+}
+
+nav ul.show{
+display:flex;
+}
+
+nav ul li{
+margin:15px 0;
+}
+
+.hero{
+height:70vh;
+}
+
+.hero h2{
+font-size:28px;
+}
+
+.hero p{
+font-size:16px;
+}
+
+.section{
+padding:50px 20px;
+}
+
+}
